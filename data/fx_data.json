@@ -1,9 +1,9 @@
 {
-  "updated_at_kst": "2026-12-29 13:08 KST",
-  "as_of_date": "2026-12-29",
-  "usdkrw": 1333.62,
-  "ma3y": 1405.78,
-  "dev_pct": -5.13,
+  "updated_at_kst": "2026-12-30 11:29 KST",
+  "as_of_date": "2026-12-30",
+  "usdkrw": 1335.98,
+  "ma3y": 1405.79,
+  "dev_pct": -4.97,
   "fx_band": 3.0,
   "regime": "strong_krw",
   "regime_label": "원화 강세 (저환율: -3% 미만)",
@@ -187,8 +187,8 @@
     },
     {
       "date": "2026-12",
-      "usdkrw": 1333.62,
-      "ma3y": 1405.78
+      "usdkrw": 1335.98,
+      "ma3y": 1405.79
     }
   ]
 }
